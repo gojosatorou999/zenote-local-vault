@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenote | Smart Notes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-feather-alt"></i>
+                <h1>Zenote</h1>
+            </div>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-input" placeholder="Search your thoughts...">
+            </div>
+            <button id="theme-toggle" class="icon-btn">
+                <i class="fas fa-moon"></i>
+            </button>
+        </header>
+
+        <main>
+            <section class="editor-section">
+                <div class="editor-card">
+                    <input type="text" id="note-title" placeholder="Title" class="title-input">
+                    <textarea id="note-content" placeholder="Type your note here..." class="content-input"></textarea>
+                    <div class="editor-actions">
+                        <button id="save-note" class="primary-btn">
+                            <i class="fas fa-plus"></i> Save Note
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="notes-section">
+                <div class="notes-grid" id="notes-grid">
+                    <!-- Notes will be injected here -->
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Zenote - Local SQLite Storage</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
